@@ -178,4 +178,4 @@ Evet. Üst bağlantı 12 saniye boyunca kurulamazsa `repeater_auto.sh` geçici y
 
 ## Lisans
 
-[MIT Lisansı](LICENSE) altında paylaşılmıştır. Resmi Tenda yazılımları Shenzhen Tenda Technology Co., Ltd. mülkiyetindedir ve bu depoda yer almaz.
+[MIT Lisansı](LICENSE) altında paylaşılmıştır. Tenda®, Shenzhen Tenda Technology Co., Ltd.'nin tescilli markasıdır; yükleme sorumluluğu kullanıcıya aittir.
