@@ -1,0 +1,10 @@
+# Firmware binaries and temporary build artifacts
+*.bin
+*.sqfs
+*.tar
+*.lzma
+sqtools/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
