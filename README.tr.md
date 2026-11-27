@@ -84,8 +84,7 @@ Linux çekirdeğine ve stok ikili dosyalara (`boa`, `libmib.so`, `configd` vb.) 
 ## Uyumluluk ve Güvenlik Uyarıları
 
 - **Desteklenen Model:** Tenda V12 AC1200 (**Donanım Revizyonu `V1.0`**)
-- **Gerekli Stok Yazılım:** `US_V12V1.0re_V56.1.1.12_multi_TDE01.bin`  
-  *(Telif hakları gereği stok `.bin` dosyası bu depoda paylaşılmaz; Tenda'nın resmi destek sitesinden indirip aşağıdaki komutla saniyeler içinde kendi modlu `.bin` dosyanızı üretebilirsiniz.)*
+- **Baz Stok Yazılım:** `US_V12V1.0re_V56.1.1.12_multi_TDE01.bin`
 
 > **Önemli Uyarılar:**
 > 1. Farklı model veya donanım revizyonlarına (`V2.0` vb.) **kesinlikle yüklemeyin**.
@@ -94,7 +93,18 @@ Linux çekirdeğine ve stok ikili dosyalara (`boa`, `libmib.so`, `configd` vb.) 
 
 ---
 
-## Adım Adım Kendi Modlu Firmware'ini Üretme
+## İndirme (Hazır `.bin`) veya Kendin Derleme
+
+### Seçenek A — Hazır `.bin` İndir (En Kolay Yol)
+
+Canlı donanımda test edilmiş çift dilli (TR/EN) hazır firmware'i doğrudan **[GitHub Releases (v4.0)](https://github.com/HolyZephyros/tenda-v12-universal-repeater/releases/latest)** bölümünden indirebilirsiniz:
+
+- **Dosya:** `Tenda_V12_V1.0_V56.1.1.12_UniversalRepeater_Mod_v4.bin` (`7,165,773` bayt)
+- **SHA256:** `9f32e29df70dd16f979cfc296093a930b9d294c6846b810db077112253b77d79`
+
+İndirdikten sonra doğrudan **[Yükleme ve Kurulum](#yükleme-ve-kurulum)** adımına geçebilirsiniz.
+
+### Seçenek B — Stok ROM'dan Kendin Üret (`patch_firmware.py`)
 
 ### 1. Gereksinimler
 

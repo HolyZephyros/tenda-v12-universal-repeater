@@ -97,7 +97,6 @@ Only **7 files** are touched inside the SquashFS root filesystem (`sqfsdiff` ver
 
 - **Supported Hardware:** Tenda V12 AC1200 (**Hardware Revision `V1.0`**, RTL8685SB + RTL8192F + RTL8812F)
 - **Required Base Firmware:** `US_V12V1.0re_V56.1.1.12_multi_TDE01.bin`
-  *(Download directly from Tenda's official support page — copyrighted stock firmware is **not** redistributed in this repository.)*
 
 > **Important Warnings:**
 > 1. **Do NOT flash** this build on any other Tenda model or hardware revision (`V2.0`, etc.).
@@ -106,7 +105,18 @@ Only **7 files** are touched inside the SquashFS root filesystem (`sqfsdiff` ver
 
 ---
 
-## Step-by-Step Build Guide
+## Download (Ready-to-Flash) vs. Build Yourself
+
+### Option A — Quick Download (Recommended for Most Users)
+
+Download the pre-built, hardware-verified bilingual (EN/TR) firmware directly from **[GitHub Releases (v4.0)](https://github.com/HolyZephyros/tenda-v12-universal-repeater/releases/latest)**:
+
+- **File:** `Tenda_V12_V1.0_V56.1.1.12_UniversalRepeater_Mod_v4.bin` (`7,165,773` bytes)
+- **SHA256:** `9f32e29df70dd16f979cfc296093a930b9d294c6846b810db077112253b77d79`
+
+Then skip straight to **[Flashing & First-Time Setup](#flashing--first-time-setup)**.
+
+### Option B — Build Reproducibly Yourself (`patch_firmware.py`)
 
 ### 1. Install Prerequisites
 
@@ -204,4 +214,4 @@ Simply upload the untouched official `US_V12V1.0re_V56.1.1.12_multi_TDE01.bin` t
 ## License
 
 Released under the [MIT License](LICENSE).  
-Tenda® and official Tenda firmware files are the property of Shenzhen Tenda Technology Co., Ltd. and are not included in this repository.
+Tenda® is a registered trademark of Shenzhen Tenda Technology Co., Ltd. This is an independent community project; flash at your own risk.
